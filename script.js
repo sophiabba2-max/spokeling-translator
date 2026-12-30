@@ -44,7 +44,7 @@ function translate(message, decoding = false) {
 
             let position = alphabet.indexOf(upperLetter)
 
-            let newPosition = (position + shift) % alphabet.length
+            let newPosition = ((position + shift) % alphabet.length + alphabet.length) % alphabet.length
 
             let newLetter = alphabet[newPosition]
 
