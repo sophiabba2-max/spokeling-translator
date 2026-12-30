@@ -1,16 +1,35 @@
 
+/* GENERAL SETTINGS */
+
 * {
     box-sizing: border-box;
 }
 
 
+/* PAGE DESIGN */
+
 body {
     margin: 0;
     color: black;
-    font-family: "Comic Sans MS", "Comic Sans", cursive;
-    background: linear-gradient(135deg, #ff0000, #ff9900, #ffff00, #00cc00, #00ccff, #3333ff, #cc00ff, #ff0000);
+    font-family: "Comic Neue", "Comic Sans MS", cursive;
+
+    background: linear-gradient(
+        135deg,
+        #ff0000,
+        #ff9900,
+        #ffff00,
+        #00cc00,
+        #00ccff,
+        #3333ff,
+        #cc00ff,
+        #ff0000
+    );
+
     background-attachment: fixed;
 }
+
+
+/* HEADER */
 
 header {
     text-align: center;
@@ -30,37 +49,58 @@ header p {
 }
 
 
+/* TRANSLATOR BOX */
+
 .translator {
     background: #c0c0c0;
     max-width: 750px;
     margin: 50px auto;
     padding: 25px;
+
     border: 3px solid white;
     outline: 3px solid #404040;
     box-shadow: 8px 8px black;
 }
 
+
+/* BOX TITLE */
+
 .translator h2 {
     color: white;
-    background: linear-gradient(90deg, #000080, #0066cc, #00ccff);
+
+    background: linear-gradient(
+        90deg,
+        #000080,
+        #0066cc,
+        #00ccff
+    );
+
     font-size: 20px;
     padding: 12px;
     margin: -25px -25px 25px;
+
     text-align: left;
     text-transform: lowercase;
+
     border-bottom: 3px solid white;
 }
 
+
+/* INPUT TEXT BOX */
 
 textarea {
     width: 100%;
     height: 160px;
     padding: 15px;
+
     background-color: white;
     color: black;
+
     border: 3px inset #808080;
-    font-family: "Comic Sans MS", cursive;
+
+    font-family: inherit;
     font-size: 16px;
+
     resize: vertical;
 }
 
@@ -73,6 +113,8 @@ textarea:focus {
 }
 
 
+/* BUTTON CONTAINER */
+
 .buttons {
     display: flex;
     justify-content: center;
@@ -81,20 +123,35 @@ textarea:focus {
     margin: 25px 0;
 }
 
+
+/* BUTTONS */
+
 button {
     padding: 10px 22px;
-    background: linear-gradient(180deg, white, #c0c0c0);
+
+    background: linear-gradient(
+        180deg,
+        white,
+        #c0c0c0
+    );
+
     color: black;
     border: 3px outset white;
-    font-family: "Comic Sans MS", cursive;
+
+    font-family: inherit;
     font-size: 15px;
     font-weight: bold;
+
     text-transform: lowercase;
     cursor: pointer;
 }
 
 button:hover {
-    background: linear-gradient(180deg, yellow, #ff9900);
+    background: linear-gradient(
+        180deg,
+        yellow,
+        #ff9900
+    );
 }
 
 button:active {
@@ -107,10 +164,13 @@ button:focus-visible {
 }
 
 
+/* RESULT BOX */
+
 .result {
     background: white;
     margin-top: 25px;
     padding: 18px;
+
     border: 3px inset #808080;
 }
 
@@ -120,22 +180,39 @@ button:focus-visible {
     margin-top: 0;
 }
 
+
+/* TRANSLATED TEXT */
+
 #outputText {
     color: #000080;
     min-height: 30px;
     overflow-wrap: anywhere;
-    font-family: "Comic Sans MS", cursive;
+
+    font-family: inherit;
     font-size: 18px;
 }
 
+
+/* COPY BUTTON */
+
 #copyButton {
-    background: linear-gradient(180deg, #ccffff, #00ccff);
+    background: linear-gradient(
+        180deg,
+        #ccffff,
+        #00ccff
+    );
 }
 
 #copyButton:hover {
-    background: linear-gradient(180deg, #ffccff, #ff66ff);
+    background: linear-gradient(
+        180deg,
+        #ffccff,
+        #ff66ff
+    );
 }
 
+
+/* FOOTER */
 
 footer {
     text-align: center;
@@ -143,6 +220,8 @@ footer {
     font-size: 14px;
 }
 
+
+/* MOBILE SETTINGS */
 
 @media (max-width: 700px) {
 
